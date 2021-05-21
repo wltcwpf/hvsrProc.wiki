@@ -1,6 +1,6 @@
 Welcome to the _**hvsrProc**_ wiki!
 
-_**hvsrProc**_ is an R package that takes time series as input, then processes and calculates Horizontal-to-Vertical Spectral Ratios. 
+_**hvsrProc**_ is an R package that takes time series as input, then processes and calculates Horizontal-to-Vertical Spectral Ratios (HVSR). 
 
 ### Overview
 * [Input files](https://github.com/wltcwpf/hvsrProc/wiki/Input-files)
