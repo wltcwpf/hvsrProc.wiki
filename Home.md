@@ -6,6 +6,6 @@ _**hvsrProc**_ is an R package that takes time series as input, then processes a
 * [Input files](https://github.com/wltcwpf/hvsrProc/wiki/Input-files)
 
 
-* [Functions]
+* [Functions](https://github.com/wltcwpf/hvsrProc/wiki/Functions)
 
-* [Usage] 
+* [Usage]
