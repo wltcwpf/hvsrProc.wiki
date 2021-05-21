@@ -8,4 +8,4 @@ _**hvsrProc**_ is an R package that takes time series as input, then processes a
 
 * [Functions](https://github.com/wltcwpf/hvsrProc/wiki/Functions)
 
-* [Usage]
+* [Usage](https://github.com/wltcwpf/hvsrProc/wiki/Usage)
