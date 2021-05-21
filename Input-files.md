@@ -3,5 +3,5 @@ The package can process two types of time series, long-duration microtremor ambi
 
 
 
-### Before: [Home](https://github.com/wltcwpf/hvsrProc/wiki/home)
+### Before: [Home](https://github.com/wltcwpf/hvsrProc/wiki)
 ### Next: [Functions](https://github.com/wltcwpf/hvsrProc/wiki/Functions)
